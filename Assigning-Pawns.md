@@ -1,0 +1,1 @@
+To open the pawn assignment window, you must click on ToolkitPawnQueue from the [Quick Menu](https://github.com/hodldeeznuts/ToolkitCore/wiki/Quick-Menu).
